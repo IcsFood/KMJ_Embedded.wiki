@@ -13,4 +13,4 @@ _( 2025/09/01 ~ 2025/12/22 )_
 |3주차|리눅스 시스템 실습|2025/09/15|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250908_Week3)|
 |4주차|DHT11, LED 모듈 연습|2025/09/22|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250922_Week4)|
 |5주차|Nord-RED 실습|2025/09/29|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250929_Week5)|
-|7주차|USB 카메라, DHT11 모듈 실습|2025/10/13|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251013_Week7)|
+|7주차|USB 카메라, MariaDB 실습|2025/10/13|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251013_Week7)|
