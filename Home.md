@@ -6,6 +6,7 @@ _( 2025/09/01 ~ 2025/12/22 )_
 
 ***
 
+## 공통 프로젝트 
 |No.|실습 내용|날짜|바로 가기|
 |:---:|:---:|:---:|:---:|
 |1주차|임베디드 시스템 알아보기|2025/09/01|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250901_Week1)|
@@ -14,3 +15,11 @@ _( 2025/09/01 ~ 2025/12/22 )_
 |4주차|DHT11, LED 모듈 연습|2025/09/22|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250922_Week4)|
 |5주차|Nord-RED 실습|2025/09/29|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/250929_Week5)|
 |7주차|USB 카메라, MariaDB 실습|2025/10/13|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251013_Week7)|
+
+***
+
+## 개별 프로젝트 
+|No.|실습 내용|날짜|바로 가기|
+|:---:|:---:|:---:|:---:|
+|9주차|개별 프로젝트 기획|2025/10/27|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251027_Week9)|
+|10주차|개별 프로젝트 실행 - 1차|2025/11/03|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251103_Week10)|
