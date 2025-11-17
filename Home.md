@@ -25,6 +25,6 @@ _( 2025/10/27 ~ 2025/12/22 )_
 
 |No.|실습 내용|날짜|바로 가기|
 |:---:|:---:|:---:|:---:|
-|10주차|개별 프로젝트 기획|2025/10/27|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251027_Week10)|
-|11주차|개별 프로젝트 실행 - 1차|2025/11/03|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251103_Week11)|
-|12주차|개별 프로젝트 실행 - 2차|2025/11/10|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251110_Week12)|
+|9주차|개별 프로젝트 기획|2025/10/27|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251027_Week9)|
+|10주차|개별 프로젝트 실행 - 1차|2025/11/03|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251103_Week10)|
+|11주차|개별 프로젝트 실행 - 2차|2025/11/10|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251110_Week11)|
