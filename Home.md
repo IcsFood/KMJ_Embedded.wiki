@@ -31,4 +31,4 @@ _( 2025/10/27 ~ 2025/12/22 )_
 |12주차|개별 프로젝트 실행 - 3차|2025/11/17|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251117_Week12)|
 |13주차|개별 프로젝트 실행 - 4차|2025/11/24|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251124_Week13)|
 |14주차|개별 프로젝트 실행 - 5차|2025/12/01|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251201_Week14)|
-|15주차|개별 프로젝트 실행 - 6차|2025/12/08|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251208_Week15)|
+|15주차|최종 결과 보고|2025/12/08|[Go](https://github.com/IcsFood/KMJ_Embedded/wiki/251208_Week15)|
